@@ -1,0 +1,6 @@
+{
+  "name": "ICOSIUM School",
+  "description": "Bilingual institutional web application for ICOSIUM School in Boufarik, Blida — featuring language programs, computer and IT courses, academic support, professional training, course catalog, and inquiry forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

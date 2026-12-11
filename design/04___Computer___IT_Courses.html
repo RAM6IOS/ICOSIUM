@@ -1,0 +1,294 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICOSIUM School — الإعلام الآلي | Informatique</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c7372375cbdc0ff3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#28549C',
+        'on-primary': '#FFFFFF',
+        'primary-deep': '#1D3765',
+        'on-primary-deep': '#FFFFFF',
+        'primary-container': '#E9EFF7',
+        'on-primary-container': '#1D3765',
+        'surface': '#FFFFFF',
+        'on-surface': '#111114',
+        'surface-muted': '#F3F5F8',
+        'on-surface-muted': '#656B75',
+        'surface-tinted': '#E9EFF7',
+        'on-surface-tinted': '#1D3765',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690005',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#E8F5E9',
+        'on-success-container': '#0F5132',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'fr-display-lg': ['46px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'fr-display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'fr-headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'fr-headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'fr-body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[lang="fr"] body { font-family: 'Inter', 'Cairo', sans-serif; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Homepage.html" class="flex items-center shrink-0" aria-label="ICOSIUM School">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRPBeIfseH2lvMhT-ZbERmcZOvRVc7DAOUAgPF9GTW1vIpd9mYkYnvj3MtRIcvBvA_8e8KspNmF_7_ErEUBXQOiWjQwzLVkEnVl1JE9iPSHutVSsoZ0aFqQK5p4xchkRkk0qxvmB1REPbJl02x35uHzsUlFh_LvLN8_lNKTV0PDim4sANGiq1xD6tAoZP_2Z40NNoibXKBNbNpnN6VxF3B1g1JN4TFhxaxwDLgdaPF3o7FEtuwqziK1F3o" alt="ICOSIUM School Logo" class="h-10 w-auto object-contain" data-stitch-original-src="7d6d88667ef342f0===../../uploads/799346803_18093375752633435_164318699883-cf0d00.jpg">
+      </a>
+      <nav class="hidden lg:flex items-center gap-gutter-lg" aria-label="Primary navigation">
+        <a href="../home/Homepage.html" class="font-label text-label-md text-on-surface-muted hover:text-primary py-1" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+        <a href="../about/AboutICOSIUM.html" class="font-label text-label-md text-on-surface-muted hover:text-primary py-1" data-ar="من نحن" data-fr="À propos">من نحن</a>
+        <a href="../languages/LanguagePrograms.html" class="font-label text-label-md text-on-surface-muted hover:text-primary py-1" data-ar="اللغات" data-fr="Langues">اللغات</a>
+        <a href="../it-courses/ComputerAndIT.html" class="font-label text-label-md text-primary border-b-2 border-primary py-1" data-ar="الإعلام الآلي" data-fr="Informatique">الإعلام الآلي</a>
+        <a href="../academic-support/AcademicSupport.html" class="font-label text-label-md text-on-surface-muted hover:text-primary py-1" data-ar="دروس الدعم" data-fr="Soutien scolaire">دروس الدعم</a>
+        <a href="../training/TrainingCourses.html" class="font-label text-label-md text-on-surface-muted hover:text-primary py-1" data-ar="الدورات" data-fr="Formations">الدورات</a>
+        <a href="../contact/Contact.html" class="font-label text-label-md text-on-surface-muted hover:text-primary py-1" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a>
+      </nav>
+      <div class="flex items-center gap-gutter-sm">
+        <div class="inline-flex items-center rounded border border-outline-variant bg-surface-muted p-0.5">
+          <button type="button" data-lang-btn="ar" class="px-2.5 py-1 rounded-sm font-label text-label-sm bg-primary text-on-primary">العربية</button>
+          <button type="button" data-lang-btn="fr" class="px-2.5 py-1 rounded-sm font-label text-label-sm text-on-surface-muted hover:text-primary">FR</button>
+        </div>
+        <a href="../catalog/CourseCatalog.html" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-deep">
+          <span data-ar="اكتشف الدورات" data-fr="Découvrir les cours">اكتشف الدورات</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-muted text-on-surface border border-outline-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-variant bg-surface px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm">
+        <a href="../home/Homepage.html" class="px-3 py-2 rounded text-on-surface hover:bg-surface-muted font-label text-label-lg" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+        <a href="../about/AboutICOSIUM.html" class="px-3 py-2 rounded text-on-surface hover:bg-surface-muted font-label text-label-lg" data-ar="من نحن" data-fr="À propos">من نحن</a>
+        <a href="../languages/LanguagePrograms.html" class="px-3 py-2 rounded text-on-surface hover:bg-surface-muted font-label text-label-lg" data-ar="اللغات" data-fr="Langues">اللغات</a>
+        <a href="../it-courses/ComputerAndIT.html" class="px-3 py-2 rounded bg-surface-tinted text-primary font-label text-label-lg" data-ar="الإعلام الآلي" data-fr="Informatique">الإعلام الآلي</a>
+        <a href="../academic-support/AcademicSupport.html" class="px-3 py-2 rounded text-on-surface hover:bg-surface-muted font-label text-label-lg" data-ar="دروس الدعم" data-fr="Soutien scolaire">دروس الدعم</a>
+        <a href="../training/TrainingCourses.html" class="px-3 py-2 rounded text-on-surface hover:bg-surface-muted font-label text-label-lg" data-ar="الدورات" data-fr="Formations">الدورات</a>
+        <a href="../contact/Contact.html" class="px-3 py-2 rounded text-on-surface hover:bg-surface-muted font-label text-label-lg" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Heading -->
+    <section class="bg-surface border-b border-outline-variant py-section-sm lg:py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-surface-tinted text-on-surface-tinted">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">computer</span>
+            <span class="font-label text-label-sm" data-ar="قسم الإعلام الآلي" data-fr="Département Informatique">قسم الإعلام الآلي</span>
+          </div>
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface" data-ar="الإعلام الآلي والتقنيات الرقمية" data-fr="Informatique et compétences numériques">الإعلام الآلي والتقنيات الرقمية</h1>
+          <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty" data-ar="طوّر مهاراتك الرقمية من خلال برامج ودروس في مجال الإعلام الآلي. جميع الفئات والبرامج قابلة للتعديل حسب الدليل الرسمي للمركز." data-fr="Développez vos compétences numériques à travers des programmes et cours d&#39;informatique. Les catégories ci-dessous sont modifiables selon le catalogue officiel.">
+            طوّر مهاراتك الرقمية من خلال برامج ودروس في مجال الإعلام الآلي. جميع الفئات والبرامج قابلة للتعديل حسب الدليل الرسمي للمركز.
+          </p>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="aspect-[16/10] bg-surface-muted border border-dashed border-outline rounded-md flex flex-col items-center justify-center gap-2 p-gutter-lg text-center">
+            <span class="material-symbols-outlined text-headline-lg text-primary" aria-hidden="true">desktop_windows</span>
+            <span class="font-label text-label-md text-on-surface" data-ar="[صورة قاعة الإعلام الآلي]" data-fr="[Computer training room photo]">[صورة قاعة الإعلام الآلي]</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editable IT Course Categories & Program Detail Cards -->
+    <section class="bg-surface-muted border-b border-outline-variant py-section-sm lg:py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl">
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mb-gutter-xl" data-ar="فئات وبرامج الإعلام الآلي (قابلة للتعديل)" data-fr="Catégories et programmes (modifiables)">فئات وبرامج الإعلام الآلي (قابلة للتعديل)</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="px-3 py-1 rounded-full bg-surface-tinted text-on-surface-tinted font-label text-label-sm self-start" data-ar="[فئة الدورة]" data-fr="[Catégorie]">[فئة الدورة]</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-ar="[اسم برنامج الإعلام الآلي]" data-fr="[Titre du programme informatique]">[اسم برنامج الإعلام الآلي]</h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-ar="[أهداف التعلم والمهارات المستهدفة]" data-fr="[Objectifs d&#39;apprentissage et compétences]">[أهداف التعلم والمهارات المستهدفة]</p>
+              <dl class="flex flex-col gap-1 border-t border-outline-variant pt-gutter-sm text-body-sm">
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="المستوى:" data-fr="Niveau :">المستوى:</dt><dd class="font-label text-on-surface" data-ar="[المستوى]" data-fr="[Niveau]">[المستوى]</dd></div>
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="المدة:" data-fr="Durée :">المدة:</dt><dd class="font-label text-on-surface" data-ar="[مدة البرنامج]" data-fr="[Durée]">[مدة البرنامج]</dd></div>
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="الرسوم:" data-fr="Tarif :">الرسوم:</dt><dd class="font-label text-on-surface" data-ar="[الرسوم]" data-fr="[Tarif]">[الرسوم]</dd></div>
+              </dl>
+            </div>
+            <a href="../registration/RegistrationInquiries.html" class="inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-deep" data-ar="اطلب المعلومات" data-fr="Demander des infos">اطلب المعلومات</a>
+          </article>
+
+          <article class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="px-3 py-1 rounded-full bg-surface-tinted text-on-surface-tinted font-label text-label-sm self-start" data-ar="[فئة الدورة]" data-fr="[Catégorie]">[فئة الدورة]</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-ar="[اسم برنامج الإعلام الآلي]" data-fr="[Titre du programme informatique]">[اسم برنامج الإعلام الآلي]</h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-ar="[أهداف التعلم والمهارات المستهدفة]" data-fr="[Objectifs d&#39;apprentissage et compétences]">[أهداف التعلم والمهارات المستهدفة]</p>
+              <dl class="flex flex-col gap-1 border-t border-outline-variant pt-gutter-sm text-body-sm">
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="المستوى:" data-fr="Niveau :">المستوى:</dt><dd class="font-label text-on-surface" data-ar="[المستوى]" data-fr="[Niveau]">[المستوى]</dd></div>
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="المدة:" data-fr="Durée :">المدة:</dt><dd class="font-label text-on-surface" data-ar="[مدة البرنامج]" data-fr="[Durée]">[مدة البرنامج]</dd></div>
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="الرسوم:" data-fr="Tarif :">الرسوم:</dt><dd class="font-label text-on-surface" data-ar="[الرسوم]" data-fr="[Tarif]">[الرسوم]</dd></div>
+              </dl>
+            </div>
+            <a href="../registration/RegistrationInquiries.html" class="inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-deep" data-ar="اطلب المعلومات" data-fr="Demander des infos">اطلب المعلومات</a>
+          </article>
+
+          <article class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="px-3 py-1 rounded-full bg-surface-tinted text-on-surface-tinted font-label text-label-sm self-start" data-ar="[فئة الدورة]" data-fr="[Catégorie]">[فئة الدورة]</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-ar="[اسم برنامج الإعلام الآلي]" data-fr="[Titre du programme informatique]">[اسم برنامج الإعلام الآلي]</h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-ar="[أهداف التعلم والمهارات المستهدفة]" data-fr="[Objectifs d&#39;apprentissage et compétences]">[أهداف التعلم والمهارات المستهدفة]</p>
+              <dl class="flex flex-col gap-1 border-t border-outline-variant pt-gutter-sm text-body-sm">
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="المستوى:" data-fr="Niveau :">المستوى:</dt><dd class="font-label text-on-surface" data-ar="[المستوى]" data-fr="[Niveau]">[المستوى]</dd></div>
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="المدة:" data-fr="Durée :">المدة:</dt><dd class="font-label text-on-surface" data-ar="[مدة البرنامج]" data-fr="[Durée]">[مدة البرنامج]</dd></div>
+                <div class="flex justify-between"><dt class="text-on-surface-muted" data-ar="الرسوم:" data-fr="Tarif :">الرسوم:</dt><dd class="font-label text-on-surface" data-ar="[الرسوم]" data-fr="[Tarif]">[الرسوم]</dd></div>
+              </dl>
+            </div>
+            <a href="../registration/RegistrationInquiries.html" class="inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-deep" data-ar="اطلب المعلومات" data-fr="Demander des infos">اطلب المعلومات</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry CTA -->
+    <section class="bg-primary text-on-primary py-section-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-md text-on-primary" data-ar="استفسر عن دورات الإعلام الآلي" data-fr="Renseignez-vous sur nos cours d&#39;informatique">استفسر عن دورات الإعلام الآلي</h2>
+          <p class="font-body text-body-md text-on-primary/90" data-ar="تواصل معنا لمعرفة البرامج والمواعيد المتاحة." data-fr="Contactez-nous pour connaître les programmes et horaires disponibles.">تواصل معنا لمعرفة البرامج والمواعيد المتاحة.</p>
+        </div>
+        <a href="../registration/RegistrationInquiries.html" class="px-gutter-lg py-3 rounded bg-surface text-primary font-label text-label-lg hover:bg-surface-tinted" data-ar="إرسال استفسار" data-fr="Envoyer une demande">إرسال استفسار</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-surface-muted border-t border-outline-variant py-section-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRPBeIfseH2lvMhT-ZbERmcZOvRVc7DAOUAgPF9GTW1vIpd9mYkYnvj3MtRIcvBvA_8e8KspNmF_7_ErEUBXQOiWjQwzLVkEnVl1JE9iPSHutVSsoZ0aFqQK5p4xchkRkk0qxvmB1REPbJl02x35uHzsUlFh_LvLN8_lNKTV0PDim4sANGiq1xD6tAoZP_2Z40NNoibXKBNbNpnN6VxF3B1g1JN4TFhxaxwDLgdaPF3o7FEtuwqziK1F3o" alt="ICOSIUM School Logo" class="h-10 w-auto object-contain self-start bg-surface p-1 rounded border border-outline-variant" data-stitch-original-src="7d6d88667ef342f0===../../uploads/799346803_18093375752633435_164318699883-cf0d00.jpg">
+        <p class="font-body text-body-sm text-on-surface-muted" data-ar="ICOSIUM — فضاء للتعلم وتطوير المهارات." data-fr="ICOSIUM — Un espace pour apprendre et développer ses compétences.">ICOSIUM — فضاء للتعلم وتطوير المهارات.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-on-surface" data-ar="البرامج التعليمية" data-fr="Programmes">البرامج التعليمية</h3>
+        <a href="../languages/LanguagePrograms.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary" data-ar="تعليم اللغات" data-fr="Apprentissage des langues">تعليم اللغات</a>
+        <a href="../it-courses/ComputerAndIT.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary" data-ar="الإعلام الآلي" data-fr="Informatique">الإعلام الآلي</a>
+        <a href="../academic-support/AcademicSupport.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary" data-ar="دروس الدعم" data-fr="Cours de soutien">دروس الدعم</a>
+        <a href="../training/TrainingCourses.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary" data-ar="الدورات التكوينية" data-fr="Formations">الدورات التكوينية</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-on-surface" data-ar="روابط سريعة" data-fr="Liens rapides">روابط سريعة</h3>
+        <a href="../about/AboutICOSIUM.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary" data-ar="من نحن" data-fr="À propos">من نحن</a>
+        <a href="../catalog/CourseCatalog.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary" data-ar="دليل الدورات" data-fr="Catalogue des cours">دليل الدورات</a>
+        <a href="../registration/RegistrationInquiries.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary" data-ar="التسجيل والاستفسارات" data-fr="Inscriptions et demandes">التسجيل والاستفسارات</a>
+        <a href="../contact/Contact.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-on-surface" data-ar="التواصل والموقع" data-fr="Contact &amp; Localisation">التواصل والموقع</h3>
+        <p class="font-body text-body-sm text-on-surface-muted">02 Boulevard Mokhtari Ali, Boufarik, Blida, Algeria</p>
+        <a href="tel:028377649" class="font-label text-label-md text-primary hover:text-primary-deep" dir="ltr">028 37 76 49</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          mobileMenu.toggleAttribute('hidden', !isHidden);
+          mobileBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+      function setLanguage(lang) {
+        document.documentElement.setAttribute('lang', lang);
+        document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+        document.querySelectorAll('[data-ar][data-fr]').forEach(el => { el.textContent = el.getAttribute('data-' + lang); });
+        document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+          const active = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('bg-primary', active);
+          btn.classList.toggle('text-on-primary', active);
+          btn.classList.toggle('text-on-surface-muted', !active);
+        });
+        try { sessionStorage.setItem('icosium_lang', lang); } catch (e) {}
+      }
+      document.querySelectorAll('[data-lang-btn]').forEach(btn => btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang-btn'))));
+      try { const s = sessionStorage.getItem('icosium_lang'); if (s === 'fr' || s === 'ar') setLanguage(s); } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>
